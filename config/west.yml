@@ -9,5 +9,9 @@ manifest:
       remote: zmkfirmware
       revision: main
       import: app/west.yml
+    - name: zmk-keyboard-cygnus_4x6_wireless
+      url: https://github.com/acarrasco0908/zmk-keyboard-cygnus_4x6_wireless.git
+      revision: main
+      path: modules/zmk-keyboard-cygnus_4x6_wireless
   self:
     path: config
